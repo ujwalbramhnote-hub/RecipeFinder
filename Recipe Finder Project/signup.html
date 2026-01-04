@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Sign Up</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Roboto', sans-serif;
+      background: linear-gradient(to right, #667eea, #764ba2);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+    }
+
+    .signup-container {
+      display: flex;
+      width: 90%;
+      max-width: 800px;
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+      overflow: hidden;
+      animation: fadeIn 1s ease-in-out forwards;
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(30px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .signup-image {
+      width: 50%;
+      background: url('https://images.unsplash.com/photo-1531746790731-6c087fecd65a?auto=format&fit=crop&w=800&q=80') center/cover no-repeat;
+    }
+
+    .signup-form {
+      width: 50%;
+      padding: 40px;
+    }
+
+    .signup-form h2 {
+      text-align: center;
+      color: #333;
+      margin-bottom: 20px;
+    }
+
+    .signup-form label {
+      font-weight: 700;
+      margin-bottom: 6px;
+      display: block;
+      color: #444;
+    }
+
+    .signup-form input {
+      width: 100%;
+      padding: 12px;
+      margin-bottom: 10px;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+      font-size: 1rem;
+    }
+
+    .signup-form input[type="submit"] {
+      background-color: #667eea;
+      color: #fff;
+      font-weight: bold;
+      border: none;
+      transition: background 0.3s ease;
+      margin-top: 10px;
+    }
+
+    .signup-form input[type="submit"]:hover {
+      background-color: #5a67d8;
+    }
+
+    .signup-form p {
+      text-align: center;
+    }
+
+    .signup-form a {
+      color: #667eea;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .error {
+      color: red;
+      font-size: 0.9rem;
+      margin-bottom: 10px;
+    }
+
+    @media (max-width: 768px) {
+      .signup-container {
+        flex-direction: column;
+      }
+
+      .signup-image {
+        display: none;
+      }
+
+      .signup-form {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="signup-container">
+    <div class="signup-image"></div>
+    <div class="signup-form">
+      <h2>Create Account</h2>
+      <form id="signupForm">
+        <label for="signupUsername">Username</label>
+        <input type="text" id="signupUsername" required>
+
+        <label for="signupPassword">Password</label>
+        <input type="password" id="signupPassword" required>
+
+        <label for="signupConfirmPassword">Confirm Password</label>
+        <input type="password" id="signupConfirmPassword" required>
+
+        <input type="submit" value="Sign Up">
+        <p>Already have an account? <a href="index.html">Login here</a></p>
+      </form>
+    </div>
+  </div>
+  <script src="user.js"></script>
+</body>
+</html>
